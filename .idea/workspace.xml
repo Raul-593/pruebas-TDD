@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1c58ea2b-6230-463e-b321-ee2503cb3d18" name="Changes" comment="Test para suma de dos o mas números">
-      <change afterPath="$PROJECT_DIR$/string_calculator/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+    <list default="true" id="1c58ea2b-6230-463e-b321-ee2503cb3d18" name="Changes" comment="test new delimiter">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/string_calculator/string_calculator.py" beforeDir="false" afterPath="$PROJECT_DIR$/string_calculator/string_calculator.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/string_calculator/test_string_calculator.py" beforeDir="false" afterPath="$PROJECT_DIR$/string_calculator/test_string_calculator.py" afterDir="false" />
     </list>
@@ -102,12 +102,21 @@
       <option name="project" value="LOCAL" />
       <updated>1787608357177</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="test new delimiter">
+      <option name="closed" value="true" />
+      <created>1787608992743</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1787608992743</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Test para suma de dos o mas números" />
-    <option name="LAST_COMMIT_MESSAGE" value="Test para suma de dos o mas números" />
+    <MESSAGE value="test new delimiter" />
+    <option name="LAST_COMMIT_MESSAGE" value="test new delimiter" />
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>
