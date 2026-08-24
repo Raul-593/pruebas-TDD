@@ -1,5 +1,6 @@
 def add(num1):
-    separar = num1.split(",")
+    delimiter = num1.replace("\n",",")
+    separar = delimiter.split(",")
     if not num1:
         return 0
     else:

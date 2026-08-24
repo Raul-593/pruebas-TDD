@@ -17,3 +17,7 @@ def test_add_two_number():
 def test_add_number_undefine():
     result = add("1,2,3,4,5")
     assert result == 15
+
+def test_new_delimiter():
+    result = add("1\n2,3")
+    assert result == 6
